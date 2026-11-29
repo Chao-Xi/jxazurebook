@@ -4649,7 +4649,7 @@ To configure a Copilot agent to send requests to the correct backend service in 
 When adding an MCP server using the onboarding wizard or custom connectors in Microsoft Copilot Studio, the Server URL is the primary endpoint used to establish the connection and discover the available tools. Once connected, Copilot can selectively govern which callable operations (like CreateTicket or EscalateIncident) are enabled for the agent directly through the Tools & Connections UI.
 
 
-### QUESTION 17 💩💩💩💩
+### QUESTION 17 💩💩💩
 
 An agent in Copilot Studio must complete tasks by automating **interactions with a legacy desktop application that does not use APIs**.
 
@@ -4720,11 +4720,11 @@ Incorrect:
 [Not A] Publishing the agent makes the bot available to end-users on live channels. While it applies settings to production, publishing is a deployment step rather than a diagnostic or setup step used to confirm execution context or inspect granular automation steps while a builder is actively testing.
 
 
-### QUESTION 18  💩💩💩
+### QUESTION 18  💩💩
 
 A company configures an agent flow that interacts with multiple systems to complete user requests. 
 
-The company must integrate external services, retrieve data, and notify users as part of the same automated flow run. 
+The company must integrate **external services, retrieve data, and notify users** as part of the same automated flow run. 
 
 To support this scenario, the agent flow must be able to do the following:
 
@@ -5081,7 +5081,7 @@ C. Require grounding for generative answers and use Azure AI Search as the retri
 需要配置：
 
 1. Azure AI Search：配置为 Generative Answers 的 grounding / retrieval source，从集中式索引检索企业内容。
-2. **关闭 Allow ungrounded responses：禁止 Agent 在没有使用知识源或工具的情况下，仅凭模型自身知识生成回答**。
+2. <mark>**关闭 Allow ungrounded responses：禁止 Agent 在没有使用知识源或工具的情况下，仅凭模型自身知识生成回答**</mark>
 3. 限制知识源：必要时启用 `Search only selected sources`，只使用指定的 Azure AI Search 数据源。
 
 Microsoft 官方文档说明，关闭 `Allow ungrounded responses` 后，如果回答没有知识源引用，Agent 会拒绝返回该回答。
@@ -5257,7 +5257,7 @@ In Microsoft Copilot Studio, you should configure the agent to use a platform-ho
 ### QUESTION 25 💩💩
 
 
-A company is configuring an agent in Copilot Studio that uses a generative answers node inside multiple topics.
+A company is configuring an agent in Copilot Studio that **uses a generative answers node inside multiple topics**.
 
 The company requires responses to meet the following requirements:
 
@@ -5265,9 +5265,9 @@ The company requires responses to meet the following requirements:
 
 - Must apply only within a specific topic.
 
-- Must continue using configured knowledge sources. 
+- **Must continue using configured knowledge sources**. 
 
-- Must comply with connector security controls.
+- **Must comply with connector security controls**.
 
 
 You need to configure a custom prompt to meet the formatting requirements.
@@ -5292,9 +5292,9 @@ B. No
 正确配置应该区分：
 
 - Executive summary format：在 Custom Prompt 中定义输出格式。
-- Specific topic only：只在指定 Topic 的 Generative Answers 节点中应用 Custom Prompt。
+- **Specific topic only：只在指定 Topic 的 Generative Answers 节点中应用 Custom Prompt**。
 - Configured knowledge sources：继续使用已配置的 Knowledge Sources。
-- Connector security controls：通过 Power Platform DLP Policies、连接权限和身份验证机制实施，而不是依赖 Prompt 指令。
+- <mark>**Connector security controls：通过 Power Platform DLP Policies、连接权限和身份验证机制实施，而不是依赖 Prompt 指令**</mark>
 
 考试记忆：
 
@@ -5329,7 +5329,7 @@ B. No
 
 正确答案：B. No
 
-虽然 Custom Prompt Tool 可以定义 Executive Summary 格式，并且可以在特定 Topic 中使用，但它是独立的 Prompt 工具，不会自动继承原有 Generative Answers Node 的知识源配置。
+虽然 Custom Prompt Tool 可以定义 Executive Summary 格式，<mark>**并且可以在特定 Topic 中使用，但它是独立的 Prompt 工具，不会自动继承原有 Generative Answers Node 的知识源配置**</mark>。
 
 题目要求同时满足：
 
@@ -5363,7 +5363,9 @@ The company requires responses to meet the following requirements:
 
 - Must apply only within a specific topic.
 
-- Must continue using configured knowledge sources. Must comply with connector security controls.
+- Must continue using configured knowledge sources.
+
+- Must comply with connector security controls.
 
 - You need to configure a custom prompt to meet the formatting requirements.
 
@@ -5388,7 +5390,7 @@ B. No
 1. Executive Summary format：Custom Prompt 可以控制回答格式。
 2. Specific topic only：可以在指定 Topic 中添加 Custom Prompt。
 3. Continue using configured knowledge sources：单独的 Custom Prompt 不会自动继承原 Generative Answers Node 的知识检索能力。
-4. Connector security controls：不能通过移除知识检索节点来保证原有知识访问流程继续运行。
+4. <mark>Connector security controls：不能通过移除知识检索节点来保证原有知识访问流程继续运行</mark>。
 
 正确做法
 
@@ -5417,13 +5419,6 @@ Explanation/Reference:
 
 Explanation:
 
-Correct:
-
-* Create a custom prompt tool in the specific topic that instructs the model to respond using an executive-summary structure.
-
-To fulfill all the requirements in the best way, you must configure the custom instructions directly inside the specific Generative Answers node properties within that targeted topic.
-
-By default, editing custom instructions at the global agent level or the Conversational boosting system topic applies globally. To scope formatting changes to only one topic while keeping configured data sources and security intact, you must override the instructions at the node level.
 
 Incorrect:
 
@@ -5744,7 +5739,7 @@ a simulated diagnostic execution to validate that data transfers correctly and e
 
 ### QUESTION 33 💩💩💩💩💩
 
-A company is integrating an agent in** Copilot Studio into a custom application by using the Microsoft 365 Agents SDK**.
+A company is integrating an agent in **Copilot Studio into a custom application by using the Microsoft 365 Agents SDK**.
 
 The project requirements specify that 
 
@@ -5778,38 +5773,20 @@ Select and Place:
 | **2** | [ 空白框 ] |
 | **3** | [ 空白框 ] |
 | **4** | [ 空白框 ] |
+| **4** | [ 空白框 ] |
+| **4** | [ 空白框 ] |
 
 ---
 
-正确答案（建议顺序）
 
-| Step | Action                                                                                         |
-| --- | --- |
-| 1    | Publish the agent.                                                                             |
-| 2    | Configure and enable the agent's target integration channel.                                   |
-| 3    | Retrieve current agent configuration values.                                                   |
-| 4    | Implement the Microsoft 365 Agents SDK in the custom app by using the retrieved configuration. |
+- Step 1: Publish the agent
+- Step 2: Retrieve the current agent configuration values
+- Step 3: Implement the Microsoft 365 Agents SDK in the app **using the agent configuration**
+- Step 4: Configure and enable the agent's target integration channel
+- Step 5: Validate the end-to-end conversation workflow in a test environment
+- Step 6: Deploy the web app to production
 
-注意：题目中的验证要求
-
-题目还明确要求 End-to-end validation must occur before production deployment，因此完整工作流还应在 SDK 实现后增加：
-
-5\. Validate the end-to-end conversation workflow in a test environment.
-
-但题目只允许选择四项，而且没有提供生产部署选项。因此，按四个依赖步骤选择时，以上四项最符合 Agent 发布和 SDK 集成的顺序。
-
-考试记忆：
-
-Publish → Enable Channel → Retrieve Configuration → Implement SDK → Validate in Test
-
------
-
-1. → Configure and enable the agent's target integration channel.
-2. → Publish the agent.
-3. → Retrieve current agent configuration values.\
-4. → Implement the Microsoft 365 Agents SDK in the app using the agent configuration.
-5. → Validate the end-to-end conversation workflow in a test environment.
-6. → Deploy the web app to production.
+**SDK in the app using the agent configuration  所以它在前面**，  
 
 
 
@@ -5886,7 +5863,7 @@ A good action to take is to review conversation transcripts.
 Troubleshooting Blocked Responses Conversation transcripts: Inspecting the downloaded or logged session transcripts allows you to look at the exact turn, user message, or grounded data that caused the Responsible AI filter to trigger the block. Application Insights telemetry: Correlating the Conversation ID from the error with custom events or exceptions in Azure Application Insights helps verify the exact internal code (such as openAIndirectAttack or ContentFiltered).
 
 
-### QUESTION 35 💩💩💩
+### QUESTION 35 💩💩
 
 A company must enable an agent in Copilot Studio to execute operations exposed by an external MCP server.
 
