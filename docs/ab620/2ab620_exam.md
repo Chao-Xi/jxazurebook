@@ -280,7 +280,7 @@ Box 4: Non-compliant User identity must be used for data access; shared or build
 
 You need to deploy the Blue Yonder Copilot agent to the public website and Microsoft Teams while ensuring compliance with the company's security and Responsible AI requirements.
 
-Which two actions should you perform before making the agent available on both channels? Each correct answer presents part of the solution.
+Which **two actions** should you **perform before making the agent available on both channels**? Each correct answer presents part of the solution.
 
 NOTE: Each correct selection is worth one point.
 
@@ -292,7 +292,7 @@ C. Embed the web channel and then rely on channel-level settings to enforce cont
 
 D. Configure Power Platform DLP policies to restrict unauthorized data connectors.
 
-E. **Publish the agent and then enable Responsible AI filters** individually for each channel.                           
+E. Publish the agent and then enable Responsible AI filters individually for each channel.                           
                              
         
 ------                     
@@ -368,7 +368,7 @@ Explanation
 
 - B — Correct: Prompt instructions can define consistent disclaimer text for generative responses, **avoiding manual edits to each individual topic.**
 - C — Correct: The scenario explicitly requires Markdown formatting and states that HTML is not supported.
-- A — Incorrect: **Adding disclaimers to every topic creates unnecessary manual work and does not ensure consistent handling across all generative responses**.
+- <mark>A — Incorrect: **Adding disclaimers to every topic creates unnecessary manual work and does not ensure consistent handling across all generative responses**.</mark>
 - <mark>D — Incorrect: **HTML formatting is not supported by the platform requirements.**</mark>
 
 > Exam tip: **Consistent disclaimers → prompt instructions; supported formatting → Markdown**.
@@ -393,7 +393,7 @@ This method ensures the disclaimer is applied universally to all AI-generated re
 ### QUESTION 5 💩
 
 
-You need to configure the agent in Copilot Studio to use internal and external partner knowledge sources to answer user questions about the airline services.
+You need to configure the agent in Copilot Studio **to use internal and external partner knowledge sources** to answer user questions about the airline services.
 
 Which two actions should you perform? Each correct answer presents part of the solution.
 
@@ -415,7 +415,7 @@ Data sources include:
 
 Travel Advisory Content: Uses REST API with partner services.
 
-**Configuring a Microsoft Graph connector to index your external data and utilizing REST APIs are highly effective and distinct strategies for supplying knowledge and actions in Microsoft Copilot Studio**.
+<mark>**Configuring a Microsoft Graph connector to index your external data and utilizing REST APIs are highly effective and distinct strategies for supplying knowledge and actions in Microsoft Copilot Studio**.</mark>
 
 **[D] Internal Scenario:**
 
@@ -470,7 +470,7 @@ B. Add a prompt modification in the generative answers node settings.
 
 C. Create a disclaimer topic that always runs first.
 
-Prompt modification supplies custom instructions that control the content and format of generated answers, so it can require the disclaimer in generated output. 
+**Prompt modification supplies custom instructions that control the content and format of generated answers**, so it can require the disclaimer in generated output. 
 
 **A disclaimer topic that runs first presents the required disclosure consistently at the beginning of the agent interaction**, without manually changing individual topics. Microsoft documents that prompt modification adds custom instructions to generative answers and can define what the agent should include in its responses
 
@@ -565,7 +565,7 @@ NOTE: Each correct selection is worth one point.
 | Requirement | Configuration |
 | :--- | :--- |
 | The agent must make the connector available for topic steps. | [ 空白框 ] |
-| The agent must run the connector call with a valid connection. | [ 空白框 ] |
+| The agent must run the connector call with a **valid connection**. | [ 空白框 ] |
 | The connector call must receive the required input values at runtime. | [ 空白框 ] |
 
 
@@ -576,7 +576,7 @@ Correct answers:
 | Requirement                                                              | Configuration                                   |
 | ------------------------------------------------------------------------ | ----------------------------------------------- |
 | 1. The agent must make the connector available for topic steps.          | <mark>Add the connector as a tool in the agent.</mark>       |
-| 2. The agent must run the connector call with a valid connection.        | Create or reuse a connection for the connector. |
+| 2. The agent must run the connector call with a **valid connection**.        | Create or reuse a connection for the connector. |
 | 3. The connector call must receive the required input values at runtime. | Map topic variables to the tool inputs.         |
 
 Explanation:
@@ -598,7 +598,7 @@ Exam takeaway:
 
 
 
-### QUESTION 2 💩💩💩💩
+### QUESTION 2 💩💩💩💩💩
 
 
 A company needs to ground an agent in Copilot Studio answers using live enterprise data from a supported system via a Microsoft Power Platform connector.
@@ -653,7 +653,7 @@ Select and Place:
 
 <mark>**Add knowledge → Select connector → Sign in → Select tables → Add to agent**<mark>
 
-This sequence first starts the knowledge-source setup, then selects the connector, establishes authentication, **chooses the data to ground answers, and completes the configuration**.
+<mark>This sequence first starts the **knowledge-source setup, then selects the connector, establishes authentication, chooses the data to ground answers, and completes the configuration**</mark>.
 
 
 Step 1: Select Add knowledge from the agent Knowledge experience 
@@ -752,7 +752,7 @@ Targeted Fix: Since the root cause was a temporary authentication error that is 
 In Microsoft Copilot Studio, the Activity history (specifically within the integrated Power Automate cloud flow management or the Copilot's topic run history) allows you to see the real-time execution status of individual runs. This is the only option that lets you immediately validate if the most recent executions succeeded right after resolving the authentication error.
 
 
-### QUESTION 4 💩💩
+### QUESTION 4 💩💩💩💩💩
 
 A company is preparing an agent flow so that it can be invoked by an agent during conversations.
 
