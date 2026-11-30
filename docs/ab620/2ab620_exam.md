@@ -1046,7 +1046,7 @@ Select and Place:
 **未使用的选项：** `Configure a generative answer without enterprise data.`（配置不含企业数据的生成式答案）在这个场景中不需要用到。生成式答案应当与知识库配合使用以提供有依据的回答，而纯粹的固定欢迎语用不上生成式节点。
 
 
-### QUESTION 8 💩💩💩
+### QUESTION 8 💩💩💩💩
 
 An agent calls a flow. The agent requires structured output values to be returned.
 
@@ -1186,7 +1186,7 @@ Select and Place:
 
 * Add required headers to the HTTP request.
 * Set the method to GET in the HTTP request.
-* Select JSON data type and save response to a variable.
+* Select JSON data type and **save response to a variable**.
 * Set the method to POST and send JSON in a request body.
 
 **HTTP Request node configuration**
