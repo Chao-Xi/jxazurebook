@@ -1235,7 +1235,7 @@ The standard HTTP GET method is specifically designed to fetch or retrieve data 
 When retrieving real-time data, the primary configuration requirement is telling Copilot Studio how to interpret the incoming data (JSON) and storing it in a custom variable so subsequent nodes in your topic can use it.
 
 
-### QUESTION 11 💩💩
+### QUESTION 11 💩💩💩
 
 A company is deploying an agent for employees.
 
@@ -1671,7 +1671,7 @@ The responses follow the required tone and format. During a compliance review, t
 
 **The company requires that the reusable instruction template continues to be used and the model used for prompt-driven responses meets governance requirements.**
 
-The solution must ensure that prompt-driven responses are generated using an approved model.
+The solution must <mark>**ensure that prompt-driven responses are generated using an approved model.**</mark>
 
 You need to configure the solution that meets the requirements.
 
@@ -2195,7 +2195,7 @@ Multi environment behavior
 
 考试记忆： **Secret → Runtime resolution；View only → Read-only；Non-secret update → Republish.**
 
-### QUESTION 27 💩💩
+### QUESTION 27 💩💩💩
 
 A company has agents in Copilot Studio.
 
@@ -2386,7 +2386,7 @@ Text in the Input field To use the user's message inside a generative answers no
 
 To scope a Generative Answers node to query only designated data within a specific topic in Microsoft Copilot Studio, you must use the "Search only selected sources" setting within the node's properties and isolate your knowledge base.
 
-**Box 3: Clear Allow the AI to use its own general knowledge **
+**Box 3: Clear Allow the AI to use its own general knowledge**
 
 You configure this correctly by unchecking/clearing the "Allow the AI to use its own general knowledge" option.
 
