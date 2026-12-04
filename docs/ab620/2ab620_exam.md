@@ -3609,7 +3609,7 @@ Select and Place:
 -  <mark>Authenticated updates → Tools-first</mark>
 
 
-### QUESTION 2 💩💩💩💩
+### QUESTION 2 💩💩💩
 
 A company has an approved custom connector that uses a REST API for an internal system.
 
@@ -4099,7 +4099,7 @@ Explanation:
 You must add a new Model Context Protocol tool to your agent and configure it with OAuth 2.0 authentication settings. This registers the server's published capabilities as native actions that the agent can orchestrate during conversation.
 
 
-### QUESTION 9 💩💩
+### QUESTION 9 💩💩💩
 
 A company needs an agent to answer questions using live enterprise records and to execute a limited set of operations in the same system. 
 
@@ -4154,7 +4154,7 @@ Select and Place:
 未使用的选项： Copilot connector knowledge source for indexed content，因为它适用于索引内容的检索，与避免索引数据的要求不符。
 
 
-### QUESTION 10 💩💩💩   
+### QUESTION 10 💩💩💩💩    
 
 A company uses an agent in Copilot Studio to **coordinate user interactions.**
 
@@ -4186,7 +4186,7 @@ Microsoft Fabric Data Agent 可以通过 Fabric semantic model 访问受治理�
 | A  | ✅  | **使用 Fabric Data Agent 访问结构化分析数据，并遵循相应的数据范围和治理控制**。    |
 | B  | ❌  | 直接查询 Fabric 表会绕过题目要求的专用 Data Agent 集成方式。           |
 | C  | ❌  | Power Automate Flow 适合流程自动化，但不是此处指定的分析 Agent 集成方式。 |
-| D  | ❌  | Copilot connector 知识源侧重索引内容检索，不适合实时结构化分析查询。        |
+| D  | ❌  | **Copilot connector 知识源侧重索引内容检索，不适合实时结构化分析查询**。        |
 
 考试记忆： Fabric 结构化分析与受治理的业务指标 → Microsoft Fabric Data Agent。
 
