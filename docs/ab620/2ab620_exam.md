@@ -4273,11 +4273,11 @@ Some user requests require grounded answers, while other requests require execut
 
 To meet the business needs, the agent must meet the following requirements:
 
-* Ground answers using results from enterprise data.
+* **Ground answers using results from enterprise data**.
 
-* Invoke callable functions exposed through a standardized tool interface.
+* <mark>Invoke callable functions exposed through a standardized tool interface</mark>.
 
-* **Write an update to a system by using an authenticated action during the conversation**.
+* <mark>**Write an update to a system by using an authenticated action during the conversation**.</mark>
 
 You need to integrate the correct approach to meet the requirements.
 
@@ -4410,13 +4410,10 @@ Select and Place:
 考试记忆：
 
 - Tenant level → Microsoft 365 Admin Center
-- Runtime → Call knowledge source（检索并遵循授权）
-- Builder → Add knowledge source to agent
+- <mark>Runtime → Call knowledge source（检索并遵循授权）</mark>
+- <mark>Builder → Add knowledge source to agent</mark>
 
 注意区分：租户管理员负责配置 Connector，Agent Builder 负责将其添加为知识源，Agent Runtime 负责调用知识源获取答案。
-
-
-
 
 
 ### QUESTION 14 💩
@@ -5097,7 +5094,7 @@ Microsoft 官方文档说明，关闭 `Allow ungrounded responses` 后，如果�
 
 考试记忆：
 
-- Grounded-only responses → Disable `Allow ungrounded responses`
+- <mark>Grounded-only responses → Disable `Allow ungrounded responses`</mark>
 - Centralized enterprise index → Azure AI Search
 - Source traceability → Citations
 
@@ -5298,7 +5295,7 @@ B. No
 
 考试记忆：
 
-**Prompt Instructions 控制模型生成内容和格式；不能替代平台级安全策略或访问控制**。
+<mark>**Prompt Instructions 控制模型生成内容和格式；不能替代平台级安全策略或访问控制**</mark>。
 
 因此答案是 B. No。
 
@@ -5353,7 +5350,7 @@ B. No
 
 A custom prompt tool is a separate AI action and does not inherently use the knowledge sources configured on a generative answers node. Formatting instructions that must apply only to a particular topic while retaining the node’s configured knowledge sources should be configured as custom instructions on that topic’s generative answers node.
 
-### QUESTION 27 💩💩💩
+### QUESTION 27 💩💩
 
 A company is configuring an agent in Copilot Studio that uses a generative answers node inside multiple topics.
 
@@ -5592,7 +5589,7 @@ You should provide the A2A endpoint information for the target agent.
 
 When configuring a Microsoft Copilot Studio agent to connect to an external agent over the Agent2Agent (A2A) protocol, providing the target agent's public communication endpoint URL is the mandatory step required to establish the connection.
 
-### QUESTION 31 
+### QUESTION 31 - Duplicated
 
 A company uses multiple Copilot Studio agents that perform specialized tasks.
 
@@ -5863,7 +5860,7 @@ A good action to take is to review conversation transcripts.
 Troubleshooting Blocked Responses Conversation transcripts: Inspecting the downloaded or logged session transcripts allows you to look at the exact turn, user message, or grounded data that caused the Responsible AI filter to trigger the block. Application Insights telemetry: Correlating the Conversation ID from the error with custom events or exceptions in Azure Application Insights helps verify the exact internal code (such as openAIndirectAttack or ContentFiltered).
 
 
-### QUESTION 35 💩💩
+### QUESTION 35 - Duplicated 
 
 A company must enable an agent in Copilot Studio to execute operations exposed by an external MCP server.
 
@@ -6631,7 +6628,7 @@ Select and Place:
 
 | Evaluation results                           | Conclusion                                                  |
 | -------------------------------------------- | ----------------------------------------------------------- |
-| Evidence of a recurring issue.               | A pattern of failure across repeated runs.                  |
+| Evidence of a recurring issue.               | **A pattern of failure across repeated runs.**                  |
 | Information provided about response quality. | The response partially matches the expected answer.         |
 | Evaluation limitations.                      | Use of a connected knowledge source during the interaction. |
 
@@ -6639,11 +6636,11 @@ Select and Place:
 
 解析
 
-1. Recurring issue：同一交互连续三次失败，且分数稳定在 0.58–0.61，说明这是重复出现的问题。
+1. **Recurring issue：同一交互连续三次失败，且分数稳定在 0.58–0.61，说明这是重复出现的问题**。
 2. Response quality：Reasoning 明确指出响应与预期答案部分匹配，因此可以判断响应质量存在一定程度的匹配，但未达到通过标准。
 3. <mark>Evaluation limitations：可以确认 Agent 使用了内部文档知识源，且没有调用工具；但这些信息不足以确定失败的具体根因<mark>。
 
-考试记忆： 重复失败可以确认问题具有持续性；部分匹配可以说明响应质量；使用了某个知识源不等于该知识源就是失败根因。
+考试记忆： **重复失败可以确认问题具有持续性；部分匹配可以说明响应质量；使用了某个知识源不等于该知识源就是失败根因**。
 
 
 Explanation/Reference:
@@ -6677,7 +6674,7 @@ Because no tools are invoked, the agent heavily relies on generative search (ret
 In contrast, specific underlying causes require explicit tool invocations or system error logs to diagnose, which are not present here.
 
 
-### QUESTION 12 💩💩💩
+### QUESTION 12 💩💩
 
 A team wants to automate solution deployment between environments. Deployments must follow a controlled, repeatable process.
 
@@ -7001,7 +6998,7 @@ E. Modify the test case because the response is not an exact match.
 
 其他选项
 
-- A 错误：没有调用任何工具（Tools invoked: None），无需调查外部工具配置。
+- <mark>A 错误：没有调用任何工具（Tools invoked: None），无需调查外部工具配置</mark>。
 - B 错误：评分不是必须达到 1.00，0.92 且语义匹配已经通过。
 - E 错误：不要求实际响应与预期响应逐字一致。
 
@@ -8018,7 +8015,7 @@ Comparing generated responses against defined expectations is exactly how you es
 Using a curated prompt list—known as an evaluation test set—is exactly how you ensure consistency. It removes subjective, one-off testing and establishes a structured framework for measuring response quality.
 
 
-### QUESTION 31 💩💩💩
+### QUESTION 31 💩💩💩💩
 
 A team has deployed an agent in Copilot Studio and needs to evaluate whether the agent is meeting its intended goals before expanding usage to a broader audience.
 
@@ -8094,7 +8091,7 @@ Finally, you analyze the gathered data against your original criteria to pinpoin
 
 
 
-### QUESTION 32  💩💩
+### QUESTION 32  💩💩??
 
 A company is configuring an agent in Copilot Studio that uses a generative answers node inside multiple topics.
 
