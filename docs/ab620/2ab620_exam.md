@@ -308,7 +308,7 @@ Why not the other options?
 
 - B: Disclaimers should be applied consistently through shared/system-level configuration, **not manually added to every topic.**
 - C: Embedding the web channel does not replace agent-level Responsible AI configuration.
-- E: Responsible AI safeguards should be configured before publication, not postponed until afterward.
+- <mark>E: Responsible AI safeguards should be configured before publication, not postponed until afterward.</mark>
 
 
 
@@ -513,7 +513,7 @@ NOTE: Each correct selection is worth one point.
 
 1. General information: Baggage policies are public information, so authentication is not required.
 2. Personal booking information: Upcoming trips contain personal data, so the customer must sign in.
-3. Internal staff access: Employees must authenticate through Microsoft Entra ID to access internal customer information.
+3. <mark>Internal staff access: Employees must authenticate through Microsoft Entra ID to access internal customer information.</mark>
 
 Unused option: Use agent author credentials for authenticated data calls.
 
