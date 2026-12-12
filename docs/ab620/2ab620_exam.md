@@ -6397,7 +6397,7 @@ NOTE: Each correct selection is worth one point.
 
 A. Replace environment variables with hard-coded values inside the agent so that runtime behavior is always consistent across environments.
 
-B. Allow builders to change environment variable values directly in Copilot Studio during topic authoring to speed deployment.
+B. <mark>Allow builders</mark> to change environment variable values directly in Copilot Studio during topic authoring to speed deployment.
 
 C. Use environment variables as read-only in Copilot Studio and change their values in the appropriate administrative authoring experience.
 
@@ -6416,7 +6416,7 @@ F. After an administrator updates a non-secret environment variable, republish a
 Option	判断	解析
 
 * A	错误	硬编码会破坏环境变量的 ALM 和跨环境配置能力。
-* B	错误	Builder 不应直接在 Copilot Studio 中修改环境变量，应通过管理界面维护。
+* **B	错误	Builder 不应直接在 Copilot Studio 中修改环境变量，应通过管理界面维护。**
 * <mark>**C	正确	在 Copilot Studio 中将环境变量作为只读配置使用，由管理员在适当的管理界面修改**<mark>。
 * <mark>**D	正确	将外部引用值存储为环境变量，使同一 Agent Solution 能够部署到不同环境**<mark>。
 * E	错误	不能假设所有类型的环境变量更新都会立即生效。
@@ -6557,7 +6557,7 @@ B. Create a new custom solution from the Solutions area.
 
 - B 正确：**在 Power Platform 的 Solutions 区域创建 Custom Solution，再将 Copilot Studio Agent 添加到其中，作为 ALM 管理和跨环境部署的容器。**
 - <mark>A 错误：Channel 用于发布和访问 Agent，不是 ALM 容器。</mark>
-- C 错误：导出 Managed Solution 是部署阶段的操作，不是创建 ALM-ready Solution 的第一步。
+- <mark>C 错误：导出 Managed Solution 是部署阶段的操作，不是创建 ALM-ready Solution 的第一步。</mark>
 - D 错误：不应绕过 Solution 直接导出 Agent；Solution 支持依赖管理、版本控制和 Pipeline 部署。
 
 考试记忆：
@@ -6848,13 +6848,13 @@ Select and Place:
 
 | Requirement                                                                 | Configuration                                        |
 | --------------------------------------------------------------------------- | ---------------------------------------------------- |
-| **Share authored topics and prompts across environments.**                      | Export as a component collection.                    |
+| <mark>**Share</mark> authored topics and prompts across environments.**                      | Export as a component collection.                    |
 | Move environment-specific configurations including connections and secrets. | Use connection references and environment variables. |
 | Automate multi-stage deployments with approvals.                            | Use an ALM pipeline.                                 |
 
 **解析**
 
-1. Component collection：将 Topics、Knowledge、Actions 等可复用 Agent 组件组织起来，并通过 Solution 导出和导入到其他环境，支持组件复用和 ALM。
+1. Component collection：<mark>将 Topics、Knowledge、Actions 等可复用 Agent 组件组织起来</mark>，并通过 Solution 导出和导入到其他环境，支持组件复用和 ALM。
 
 
 2. **Connection references + Environment variables：Connection references 管理连接配置**；Environment variables 管理不同环境的 URL、密钥等配置，避免硬编码。
@@ -6931,8 +6931,8 @@ F. Increase the connector timeout.
 
 为什么不选其他选项
 
-- **B. Update the flow trigger definition（更新流触发器定义）**：这是**修改**操作，而非**调查**操作。在未找到根本原因前更改触发器，可能会引入新的问题，甚至掩盖原有的间歇性故障。
-- **D. Review flow analytics summary（查看流分析摘要）**：分析选项卡提供的是**聚合层面**的视图（如运行次数、整体失败率、性能趋势），用于观察宏观健康度，**无法**帮你定位某次具体失败的根本原因。
+- **B. Update the flow trigger definition（更新流触发器定义）**：这是**修改**操作，而非**调查**操作。在未找到根本原因前更改触发器，可能会引入新的问题，甚至掩盖原有的间歇性故障<。
+- <mark>**D. Review flow analytics summary（查看流分析摘要）**：分析选项卡提供的是**聚合层面**的视图（如运行次数、整体失败率、性能趋势）</mark>，用于观察宏观健康度，**无法**帮你定位某次具体失败的根本原因。
 - **E. Review flow run history（查看流运行历史）**：这个表述过于宽泛。虽然“活动”选项卡本质上就是运行历史，但选项C精确指出了在历史列表中查看**“错误”列**这一具体诊断动作，是更准确、更具可操作性的选择。仅“查看历史”而不聚焦于错误信息，不足以构成完整的诊断方案。
 
 
@@ -7142,10 +7142,10 @@ Select and Place:
 
 | Step | Action                                                                         |
 | ---- | ------------------------------------------------------------------------------ |
-| 1    | Identify the high-value conversational intents the agent must handle.          |
-| 2    | Author representative user prompts that trigger the identified intents.        |
-| 3    | Define the expected outcomes and success criteria for each interaction.        |
-| 4    | Baseline the test set to ensure deterministic evaluation across repeated runs. |
+| 1    | Identify the high-value conversational <mark>intents</mark> the agent must handle.          |
+| 2    | Author representative user prompts that trigger the <mark>identified intents</mark>.        |
+| 3    | Define the <mark>expected outcomes and success criteria</mark> for each interaction.        |
+| 4    | <mark>Baseline the test set</mark> to ensure deterministic evaluation across repeated runs. |
 
 解析
 
@@ -7355,7 +7355,7 @@ Expected and generated responses: The evaluation results explicitly show a side-
 This allows you to conclude exactly how well the agent's outputs align with your test cases.
 
 
-### QUESTION 21 💩💩💩💩
+### QUESTION 21 💩💩💩💩💩💩
 
 A company uses an agent in Copilot Studio in production and requires centralized monitoring for operational visibility and troubleshooting. The team decides to use Application Insights as the monitoring solution.
 
@@ -7555,8 +7555,6 @@ Incorrect:
 
 * Publishing an agent to a channel is not the required or correct ALM container for transporting agents between environments.
 
-* To export, import, and manage agents between environments, you need to create and use a custom solution.
-
 
 
 ### QUESTION 24 💩
@@ -7654,7 +7652,7 @@ How to configure:
 
 Important implementation note: To explicitly prevent automatic retries, also set the connector action's retry policy to None. This is a separate setting, not one of the four answer choices.
 
-**Exam takeaway: Scope + Run after = Try/Catch error-handling pattern.**
+<mark>**Exam takeaway: Scope + Run after = Try/Catch error-handling pattern.**</mark>
 
 
 **Correct Answer: BD**
@@ -7701,7 +7699,7 @@ For an agent built and managed in Copilot Studio in Microsoft Teams, Microsoft s
 Steps:
 
 1. **Open the Power Apps app in the source Team.**
-2. **Export customizations and select the existing agent&&.
+2. **Export customizations and select the existing agent**.
 3. Download the exported package.
 4. Open the Power Apps app in the target Team.
 5. Import the customizations.
@@ -7719,8 +7717,8 @@ Exam takeaway:
 
 | Agent type              | Supported ALM migration                             |
 | ----------------------- | --------------------------------------------------- |
-| Copilot Studio Web App  | Power Platform Custom Solution (Export/Import)      |
-| Copilot Studio in Teams | Power Apps Teams app (Export/Import customizations) |
+| Copilot Studio Web App  | <mark>Power Platform Custom Solution (Export/Import)</mark>      |
+| Copilot Studio in Teams | <mark>Power Apps Teams app (Export/Import customizations)</mark> |
 
 
 ### QUESTION 27 
@@ -8051,10 +8049,10 @@ Correct sequence:
 
 | Step | Action                                                            |
 | ---- | ----------------------------------------------------------------- |
-| 1    | Define the success criteria and evaluation objectives.            |
-| 2    | Select the evaluation method and metrics aligned to the criteria. |
-| 3    | Collect agent interaction data and evaluation signals.            |
-| 4    | Review evaluation results and identify improvement opportunities. |
+| 1    | **Define** the success criteria and evaluation objectives.            |
+| 2    | **Select** the evaluation method and metrics aligned to the criteria. |
+| 3    | **Collect** agent interaction data and evaluation signals.            |
+| 4    | **Review** evaluation results and identify improvement opportunities. |
 
 Explanation:
 
