@@ -535,7 +535,7 @@ Scenario: **Internal staff:** Authenticate via Microsoft Entra ID.
 
 ## Question Set 2
 
-### QUESTION 1 💩💩💩
+### QUESTION 1 💩💩💩💩
 
 
 A company has an existing custom connector that is approved and available in the environment. A builder wants an agent in Copilot Studio to call the connector during a conversation to retrieve information from an internal system.
@@ -954,7 +954,7 @@ Hot Area:
 1. <mark>Text input parameter: Defines an input that the agent passes to the agent flow when invoking it.</mark>
 2. <mark>Text output parameter: Defines an output that the flow returns to the agent after execution.</mark>
 
-**Exam tip: Agent → Flow = Input parameter; Flow → Agent = Output parameter.**
+<mark>**Exam tip: Agent → Flow = Input parameter; Flow → Agent = Output parameter.**</mark>
 
 
 Explanation/Reference:
@@ -1091,7 +1091,7 @@ Explanation:
 
 Validating your parameter definitions is the correct first step. Unexpected or empty values typically occur because of a schema mismatch or because unsupported, nested data types are passed directly between the agent and the Power Automate flow.
 
-### QUESTION 9 💩💩💩
+### QUESTION 9 💩💩💩💩
 
 A company is building an agent in Copilot Studio.
 
@@ -1300,7 +1300,7 @@ The company has the following requirements for the application:
 
 - **End-to-end validation must occur before production deployment**.
 
-You need to plan the deployment workflow to integrate the agent.
+<mark>You need to plan the deployment workflow to integrate the agent.</mark>
 
 In which order should you perform the actions? To answer, move all actions from the list of actions to the answer area and arrange them in the correct order.
 
@@ -1313,7 +1313,7 @@ Select and Place:
 * Deploy the web app to production.
 * Implement the Microsoft 365 Agents SDK in the app using the agent configuration.
 * Publish the agent.
-* Validate the end-to-end conversation workflow in a test environment.
+* Validate the end-to-end conversation workflow **in a test environment**.
 
 
 | Answer Area |
@@ -1445,7 +1445,7 @@ NOTE: Each correct selection is worth one point.
 | :--- | :--- |
 | Support grounding from indexed data. | [ 下拉选项框 ]<br>- Retrieve indexed content<br>- Execute runtime operations.<br>- Retrieve live data at runtime. |
 | Use existing access controls from the source system. | [ 下拉选项框 ]<br>- Respect existing permissions.<br>- Bypass permissions for faster retrieval.<br>- Respect existing permissions from agent authors. |
-| Support read-only operations. | [ 下拉选项框 ]<br>- Prevent transactional updates.<br>- Allow authenticated write operations.<br>- Enable updates for enhanced performance. |
+| <mark>Support read-only operations</mark>. | [ 下拉选项框 ]<br>- Prevent transactional updates.<br>- Allow authenticated write operations.<br>- Enable updates for enhanced performance. |
 
 
 ----
@@ -1828,9 +1828,7 @@ Explanation/Reference:
 
 Explanation:
 
-Correct:
-
-* **Configure run after conditions for failure paths.**
+<mark>Correct: **Configure run after conditions for failure paths.**</mark>
 
 You should configure the "Run after" conditions in Power Automate (the underlying flow engine) to handle these failures in a controlled and predictable way.
 
@@ -2364,7 +2362,7 @@ Select and Place:
 
 1. `Activity.Text`：将用户当前输入的消息传递给生成式答案节点。
 2. Search only selected sources：将检索范围限制在指定的知识源。
-3. Clear Allow the AI to use its own general knowledge：禁止模型使用自身的一般知识作答，确保回答基于获准的企业数据。
+3. <mark>Clear Allow the AI to use its own general knowledge：禁止模型使用自身的一般知识作答，确保回答基于获准的企业数据</mark>。
 
 未使用的选项： Enable generative orchestration for the agent。
 
