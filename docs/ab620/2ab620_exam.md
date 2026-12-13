@@ -2770,9 +2770,9 @@ Select and Place:
 
 | Scenario                                                                                 | Implementation method          |
 | ---------------------------------------------------------------------------------------- | ------------------------------ |
-| A topic includes a series of steps that replicate logic already defined in another flow. | Use a Go to another topic node |
+| A topic includes a series of steps that replicate logic **already defined in another flow**. | Use a Go to another topic node |
 | A topic provides a natural language explanation of a process but does not execute it.    | Use a generative answers node. |
-| A topic includes a step that triggers a reusable process to update booking details.      | Use a tool node.               |
+| A topic includes a step that **triggers a reusable process** to update booking details.      | Use a tool node.               |
 
 解析
 
