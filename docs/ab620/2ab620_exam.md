@@ -3711,7 +3711,7 @@ To meet business needs, the knowledge source must meet the following requirement
 
 * The agent must ensure answers are grounded using the specified Azure AI Search index.
 
-You need to connect to Azure AI Search as a knowledge source for the agent.
+**You need to connect to Azure AI Search as a knowledge source for the agent**.
 
 In which order should you perform the actions? To answer, move all actions from the list of actions to the answer area and arrange them in the correct order.
 
@@ -4097,7 +4097,7 @@ Explanation:
 You must add a new Model Context Protocol tool to your agent and configure it with OAuth 2.0 authentication settings. This registers the server's published capabilities as native actions that the agent can orchestrate during conversation.
 
 
-### QUESTION 9 💩💩💩
+### QUESTION 9 💩💩💡
 
 A company needs an agent to answer questions using live enterprise records and to execute a limited set of operations in the same system. 
 
@@ -4141,7 +4141,7 @@ Select and Place:
 | ------------------------------------------------------------------ | ------------------------------------------------ |
 | The agent must update a record using authenticated access.         | Power Platform connector tool.                   |
 | The agent must answer questions using live data at runtime.        | Power Platform connector as real-time knowledge. |
-| The agent must avoid indexing enterprise data into a search index. | Power Platform connector as real-time knowledge. |
+| The agent **must avoid indexing enterprise data** into a search index. | Power Platform connector as real-time knowledge. |
 
 解析
 
@@ -4390,9 +4390,9 @@ Select and Place:
 
 | Requirement            | Configuration                                                  |
 | ---------------------- | -------------------------------------------------------------- |
-| Tenant administration  | Configure the Copilot connector in Microsoft 365 Admin Center. |
-| Agent runtime behavior | Call the connector knowledge source.                           |
-| Builder configuration  | Add the Copilot connector as a knowledge source.               |
+| Tenant administration  | **Configure** the Copilot connector in Microsoft 365 Admin Center. |
+| Agent runtime behavior | **Call** the connector knowledge source.                           |
+| Builder configuration  | **Add** the Copilot connector as a knowledge source.               |
 
 未使用的选项：
 
@@ -4495,7 +4495,7 @@ Model Control: To strictly guarantee that an enterprise-approved foundation mode
 Connection Workflow: Deploying the custom model in Azure AI Studio (formerly encompassing parts of Azure AI Foundry) and connecting it to Copilot Studio ensures the orchestration layer routes prompts directly to your certified LLM.
 
 
-### QUESTION 15 💩💩
+### QUESTION 15 💩💩💡
 
 A company uses an agent in Copilot Studio to generate structured responses for internal users.
 
