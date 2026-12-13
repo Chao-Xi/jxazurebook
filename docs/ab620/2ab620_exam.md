@@ -2907,7 +2907,7 @@ Fabrikam Inc. has also defined a collaboration requirement with the existing Ser
 
 Finally, Fabrikarn Inc. plans to support a partner integration:
 
-* For shipment tracking inquiries, Fabrikam Inc. will delegate to a partner-provided agent that is only available through a standardized agent-to-agent endpoint.
+* **For shipment tracking inquiries, Fabrikam Inc. will delegate to a partner-provided agent that <mark>is only available through a standardized agent-to-agent endpoint.</mark>**
 
 **Issues and constraints**
 
@@ -3205,7 +3205,7 @@ Select and Place:
 
 
 
-### QUESTION 6 💩💩💩
+### QUESTION 6 💩💩💩💩
 
 You need to design a solution that provides Fabrikam Inc. with a multi-agent design approach with existing agents.
 
@@ -3474,7 +3474,7 @@ Fabrikam Inc. already has two assets the team wants to reuse:
 Fabrikam Inc. has also defined a collaboration requirement with the existing Service Desk Agent: The primary agent must delegate IT-specific requests to the existing Service Desk Agent rather than reimplement ticket creation logic.
 
 
-### QUESTION 10 💩💩💩💩
+### QUESTION 10 💩💩💩💩💩
 
 You need to add Fabrikam Inc.’s MCP servers as a tool so the agent can perform the required operations during conversations.
 
