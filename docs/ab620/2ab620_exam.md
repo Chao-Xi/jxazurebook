@@ -972,7 +972,7 @@ To return structured results from an agent flow to your agent in Microsoft Copil
 In Microsoft Copilot Studio, when a topic or bot calls a Power Automate flow, data is sent into the flow via input parameters. To pass data, objects, or structured results back to the copilot during the exact same flow run, you must explicitly define one or more output parameters (such as a text, number, or boolean output) in the "Return value(s) to Power Virtual Agents/Copilot Studio" final step of the flow.
 
 
-### QUESTION 7 💩💩💩
+### QUESTION 7 💩💩💩💩
 
 You are configuring an agent in Copilot Studio for an organization. The organization uses Microsoft Dataverse, Dynamics 365, and SharePoint Online.
 
