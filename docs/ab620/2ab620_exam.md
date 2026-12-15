@@ -1842,14 +1842,14 @@ How to Configure the Flow for Failure Handling To meet your requirements, you ne
 
 Incorrect:
 
-* **Retry the failing action without handling failure**.
+* <mark>**Retry the failing action without handling failure**.</mark>
 
-* **Send a notification with relevant error details**.
+* <mark>**Send a notification with relevant error details**.</mark>
 
-* **Terminate the flow immediately on error**.
+* <mark>**Terminate the flow immediately on error**.</mark>
 
 
-### QUESTION 21 💩💩
+### QUESTION 21 💩💩💩💩
 
 A company requires an agent in Copilot Studio to answer questions using content stored in a third-party knowledge base system and **reuse that content for knowledge grounding**.
 
