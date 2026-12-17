@@ -3607,7 +3607,7 @@ Select and Place:
 -  <mark>Authenticated updates → Tools-first</mark>
 
 
-### QUESTION 2 💩💩💩
+### QUESTION 2 💩💩💩💩
 
 A company has an approved custom connector that uses a REST API for an internal system.
 
@@ -3757,7 +3757,7 @@ Select and Place:
 4. Specify index：选择包含企业内容的指定索引，确保回答基于正确的数据。
 5. Associate with agent：完成配置并将知识源关联到 Agent。
 
-考试记忆： **启动添加 → 创建连接 → 配置认证 → 选择索引 → 关联 Agent**。
+<span style="color:#FF6600">考试记忆： **启动添加 → 创建连接 → 配置认证 → 选择索引 → 关联 Agent**。</span>
 
 Explanation/Reference:
 
@@ -4511,7 +4511,7 @@ Which two actions should you perform? Each correct answer presents part of the s
 
 NOTE: Each correct selection is worth one point.
 
-A. Publish the agent to apply the Foundry model selection automatically.
+A. Publish the agent to apply the <mark>Foundry model</mark> selection automatically.
 
 B. Configure Azure AI Search as the grounding source, so the model choice is enforced.
 
@@ -5957,7 +5957,7 @@ Defining test sets of prompts and expectations is the correct and recommended ac
 Microsoft Copilot Studio includes a built-in feature specifically designed for this purpose called Agent Evaluation. This framework replaces subjective spot-checking with automated, scalable regression testing to ensure your agent behaves safely and consistently before you expand user access.
 
 
-### QUESTION 2
+### QUESTION 2 💩
 
 A company builds agents in Copilot Studio in a development environment.
 
