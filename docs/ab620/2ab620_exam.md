@@ -2907,7 +2907,7 @@ Fabrikam Inc. has also defined a collaboration requirement with the existing Ser
 
 Finally, Fabrikarn Inc. plans to support a partner integration:
 
-* **For shipment tracking inquiries, Fabrikam Inc. will delegate to a partner-provided agent that <mark>is only available through a standardized agent-to-agent endpoint.</mark>**
+* <span style="color:#FF6600">**For shipment tracking inquiries, Fabrikam Inc. will delegate to a partner-provided agent that is only available through a standardized agent-to-agent endpoint.**</span>
 
 **Issues and constraints**
 
@@ -3078,7 +3078,7 @@ Select and Place:
 考试记忆：
 
 - **权限控制选 Share + control edit access**；
-- **跨 Agent 复用选 Component collection**；
+- <span style="color:#FF6600">**跨 Agent 复用选 Component collection**</span>；
 - **限定单个 Agent 使用选 Restrict component collection**。
 
 Explanation/Reference:
@@ -3245,14 +3245,14 @@ Select and Place:
  解析
 
 1. Policy questions → Knowledge-focused agent：利用 Azure AI Search 等企业知识源检索政策和操作流程，并提供可追溯的依据。
-2. Operational metrics → Data-access agent：**委派给 Fabric Data Agent，通过 Fabric semantic model 获取最新的运营指标**。
+2. <span style="color:#FF6600">Operational metrics → Data-access agent：**委派给 Fabric Data Agent，通过 Fabric semantic model 获取最新的运营指标**</span>
 3. Transactions → **Tools-first agent：通过 MCP 工具执行经过身份验证的业务操作，例如创建零件申请、更新服务工单状态**。
 
 考试记忆：
 
-- 知识问答 → Knowledge-focused
-- <mark>数据与指标 → Data-access<mark>
-- <mark>业务操作与事务 → Tools-first<mark>
+- **知识问答 → Knowledge-focused**
+- **<mark>数据与指标 → Data-access<mark>**
+- **<mark>业务操作与事务 → Tools-first<mark>**
 
 不要把所有逻辑都放进单一 Agent；这会增加重复实现和维护成本，不符合 Fabrikam 的模块化与复用要求。
 
@@ -3512,9 +3512,9 @@ Select and Place:
 
 解析
 
-1.**PartsOps → OAuth 2.0：PartsOps 要求按用户身份进行认证，以便追踪是谁执行了零件查询或创建申请等操作**。
-2. **WarrantyRules → API key：WarrantyRules 使用团队共享的 API Key，符合题目给出的认证要求**。
-3. **Server description：描述 MCP server 的职责和用途，帮助 Agent 判断何时调用相应工具**。
+1. <span style="color:#FF6600">**PartsOps → OAuth 2.0：PartsOps 要求按用户身份进行认证，以便追踪是谁执行了零件查询或创建申请等操作**</span>。
+2. <span style="color:#FF6600">**WarrantyRules → API key：WarrantyRules 使用团队共享的 API Key，符合题目给出的认证要求**</span>
+3. <span style="color:#FF6600">**Server description：描述 MCP server 的职责和用途，帮助 Agent 判断何时调用相应工具**</span>。
 
 未使用的选项： Use the same authentication type for the MCP servers。两个 MCP server 的认证要求不同，因此不应强制使用相同的认证类型。
 
