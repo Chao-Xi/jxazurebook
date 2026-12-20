@@ -6239,7 +6239,7 @@ NOTE: Each correct selection is worth one point.
 
 | Scenario | Configuration |
 | :--- | :--- |
-| Update a sensitive configuration value and the change takes effect at runtime without republishing the agent. | [ 下拉选项框 ]<br>- Only in production<br>- Only after publishing<br>- Secret environment variable |
+| Update a **sensitive configuration value** and the change takes effect at runtime without republishing the agent. | [ 下拉选项框 ]<br>- Only in production<br>- Only after publishing<br>- Secret environment variable |
 | **Confirm a configuration value but not modify it** from Copilot Studio. | [ 下拉选项框 ]<br>- Publishing settings<br>- Conversation volume<br>- Managed environment variable |
 | Update a **non-secret configuration value** and the updated value needs to be used by the published agent at runtime. | [ 下拉选项框 ]<br>- String environment variable<br>- Live chat history<br>- Channel rollout status |
 
@@ -7119,10 +7119,10 @@ Select and Place:
 
 **Agent performance evaluation sequence (Options)**
 
-* Define the expected outcomes and success criteria for each interaction.
-* Author representative user prompts that trigger the identified intents.
-* Identify the high-value conversational intents the agent must handle.
-* Baseline the test set to ensure deterministic evaluation across repeated runs.
+* **Define the expected outcomes** and success criteria for each interaction.
+* Author representative user prompts that trigger the **identified intents.**
+* **Identify the high-value conversational intents **the agent must handle.
+* Baseline the **test set** to ensure deterministic evaluation across repeated runs.
 
 
 **Answer Area**
@@ -8087,7 +8087,7 @@ Finally, you analyze the gathered data against your original criteria to pinpoin
 
 
 
-### QUESTION 32  💩💩??
+### QUESTION 32  💩💩💡
 
 A company is configuring an agent in Copilot Studio that uses a generative answers node inside multiple topics.
 
