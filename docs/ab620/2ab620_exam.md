@@ -110,10 +110,10 @@ The agent must use scalable methods for knowledge integration and must not rely 
 
 **Compliance and security**
 
-- Power Platform DLP policies must be enforced to block unauthorized data flows.
-- Responsible AI content moderation filters must be enabled.
-- <mark>**Prompt modifications must be added to enforce tone, disclaimers, and refusal behavior**. 
-- Disclaimers must be applied consistently across all generative responses. Manual edits to individual topics must be avoided.</mark>
+- <span style="color:#FF6600">Power Platform DLP policies must be enforced to block unauthorized data flows</span>.
+- <span style="color:#FF6600">Responsible AI content moderation filters must be enabled</span>.
+- **Prompt modifications must be added to enforce tone, disclaimers, and refusal behavior**. 
+- Disclaimers must be applied consistently across all generative responses. Manual edits to individual topics must be avoided.
 
 
 **Monitoring and maintenance**
@@ -474,7 +474,7 @@ C. Create a disclaimer topic that always runs first.
 
 **A disclaimer topic that runs first presents the required disclosure consistently at the beginning of the agent interaction**, without manually changing individual topics. Microsoft documents that prompt modification adds custom instructions to generative answers and can define what the agent should include in its responses
 
-### QUESTION 7 💩💩
+### QUESTION 7 💩💩💩
 
 You need to determine which authentication model should be applied to each Blue Yonder Copilot interaction scenario to comply with the company's security and governance requirements.
 
@@ -1643,7 +1643,7 @@ Correct answer: B. No.
 
 Correct:
 
-* **Configure run after conditions for failure paths**.
+* <span style="color:#FF6600">**Configure run after conditions for failure paths**.</span>
 
 You should configure the "Run after" conditions in Power Automate (the underlying flow engine) to handle these failures in a controlled and predictable way.
 
@@ -1709,7 +1709,7 @@ Why not the others?
 - B: Azure AI Search provides grounding; it does not enforce model approval.
 - D: Publishing does not automatically switch the model to an approved one.
 - <mark>E: Citations improve traceability but do not control model selection</mark>.
-- F: Instructions cannot enforce which underlying model is used.
+- <span style="color:#FF6600">F: Instructions cannot enforce which underlying model is used.</span>
 
 **Exam tip: Model governance requires configuring the model itself; prompt templates control response behavior, not model selection.**
 
@@ -1960,7 +1960,7 @@ Select and Place:
 
 - Runtime access → Real-time connector.
 
-### QUESTION 23 💩💩
+### QUESTION 23 💩💩💩
 
 A tenant administrator configures a Copilot connector that **indexes content from an external knowledge system into Microsoft Graph.**
 
@@ -3359,7 +3359,7 @@ The alternative choices (such as uploading documents, configuring Azure AI Searc
 
 
 
-### QUESTION 8 💩💩💩
+### QUESTION 8 💩💩💩💩💩
 
 You need to ensure **that performance-related questions** are handled in accordance with Fabrikam Inc.’s defined architecture and business requirements.
 
