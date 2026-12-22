@@ -3551,7 +3551,7 @@ A company is building a Copilot Studio solution that must answer policy question
 
 The company decides to use multiple specialized agents rather than a single monolithic agent. 
 
-Custom agents for each action already exist.
+**Custom agents for each action already exist.**
 
 To meet the business needs, the solution must meet the following requirements:
 
@@ -3719,11 +3719,11 @@ Select and Place:
 
 **Azure AI Search knowledge source connection steps (Options)**
 
-* Configure the authentication method and provide the required connection details.
-* Associate the configured knowledge source with the agent.
-* Create a new Azure AI Search connection.
-* Initiate the process to add a knowledge source to the agent.
-* Specify the Azure AI Search index to use for grounding.
+* **Configure the authentication** method and provide the required connection details.
+* **Associate the configured knowledge source with the agent**.
+* Create a new Azure **AI Search connection**.
+* **Initiate the process** to add a knowledge source to the agent.
+* Specify the **Azure AI Search index** to use for grounding.
 
 
 
