@@ -4186,7 +4186,7 @@ Microsoft Fabric Data Agent 可以通过 Fabric semantic model 访问受治理�
 | C  | ❌  | Power Automate Flow 适合流程自动化，但不是此处指定的分析 Agent 集成方式。 |
 | D  | ❌  | **Copilot connector 知识源侧重索引内容检索，不适合实时结构化分析查询**。        |
 
-考试记忆： Fabric 结构化分析与受治理的业务指标 → Microsoft Fabric Data Agent。
+<span style="color:#FF6600">考试记忆： **Fabric 结构化分析与受治理的业务指标 → Microsoft Fabric Data Agent**</span>。
 
 
 **Correct Answer: A**
@@ -4794,7 +4794,7 @@ You should add a standard connector. Standard and custom Power Platform connecto
 **Box 3: Trigger a notification**
 
 
-### QUESTION 19  💩💩
+### QUESTION 19  💩💩💩
 
 An agent in Copilot Studio must **retrieve real-time data from an external system that exposes a REST API.** 
 
@@ -4823,6 +4823,8 @@ D. Add the REST API as a knowledge source so the agent can query it during conve
 E. Enable generative answers and rely on the model to fetch the REST API data automatically.
 
 F. Create a global variable to store the API URL and call it using a Redirect node.
+
+-----------------
 
 
 正确答案：A、C
