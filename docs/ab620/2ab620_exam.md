@@ -7123,7 +7123,7 @@ Select and Place:
 
 * **Define the expected outcomes** and success criteria for each interaction.
 * Author representative user prompts that trigger the **identified intents.**
-* **Identify the high-value conversational intents **the agent must handle.
+* **Identify the high-value conversational intents** the agent must handle.
 * Baseline the **test set** to ensure deterministic evaluation across repeated runs.
 
 
