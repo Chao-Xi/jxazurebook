@@ -145,7 +145,7 @@ The agent must deliver accurate, helpful, and safe responses across multiple cha
 It must adhere to strict data protection and Responsible AI standards while improving customer service efficiency and satisfaction
 
 
-### QUESTION 1 💩💩💩 
+### QUESTION 1 💩💩 
 
 You need to configure the agent in Copilot Studio to **meet Blue Vender's Responsible AI and data protection requirements.**
 
@@ -171,6 +171,19 @@ Select and Place:
 
 
 ------
+
+
+> **Compliance and security**
+>
+> Power Platform DLP policies must be enforced to block unauthorized data flows.
+>
+> Responsible AI content moderation filters must be enabled.
+>
+> Prompt modifications must be added to enforce tone, disclaimers, and refusal behavior.
+>
+> Disclaimers must be applied consistently across all generative responses. Manual edits to individual topics must be avoided.
+
+
 
 
 这道题建议选择以下三个动作：
@@ -338,7 +351,7 @@ Exam tip: When the question emphasizes both consistent generative behavior and d
 因此，如果你正在准备考试并且已有可靠的官方答案来源，可以暂时记录 A、E（题库答案），但需要注意：从严格的技术和安全部署顺序来看，E 的措辞并不严谨。
 
 
-### QUESTION 4 💩💩
+### QUESTION 4 💩
 
 You need to configure the Blue Yonder Copilot agent's **responses in accordance with the company's content control and platform requirements.**
 
@@ -390,12 +403,12 @@ The best approach is to configure prompt instructions that include disclaimer te
 
 This method ensures the disclaimer is applied universally to all AI-generated responses without manual duplication across topics. It scales effectively and reduces maintenance overhead.
 
-### QUESTION 5 💩
+### QUESTION 5 💩💩
 
 
 You need to configure the agent in Copilot Studio **to use internal and external partner knowledge sources** to answer user questions about the airline services.
 
-Which two actions should you perform? Each correct answer presents part of the solution.
+**Which two actions** should you perform? Each correct answer presents part of the solution.
 
 NOTE: Each correct selection is worth one point.
 
@@ -442,7 +455,7 @@ Why the other options are incorrect
 
 Exam tip: Use knowledge sources for internal documents and supported connectors for external partner content.
 
-### QUESTION 6 💩💩💩
+### QUESTION 6 💩💩💩💩
 
 You need to ensure that every AI-generated response from the agent in Copilot Studio includes a disclaimer that complies with the company's security and governance policies.
 
@@ -474,7 +487,7 @@ C. Create a disclaimer topic that always runs first.
 
 **A disclaimer topic that runs first presents the required disclosure consistently at the beginning of the agent interaction**, without manually changing individual topics. Microsoft documents that prompt modification adds custom instructions to generative answers and can define what the agent should include in its responses
 
-### QUESTION 7 💩💩💩
+### QUESTION 7 💩💩
 
 You need to determine which authentication model should be applied to each Blue Yonder Copilot interaction scenario to comply with the company's security and governance requirements.
 
@@ -535,7 +548,7 @@ Scenario: **Internal staff:** Authenticate via Microsoft Entra ID.
 
 ## Question Set 2
 
-### QUESTION 1 💩💩💩💩
+### QUESTION 1 💩💩💩
 
 
 A company has an existing custom connector that is approved and available in the environment. A builder wants an agent in Copilot Studio to call the connector during a conversation to retrieve information from an internal system.
@@ -598,7 +611,7 @@ Exam takeaway:
 
 
 
-### QUESTION 2 💩💩💩💩💩
+### QUESTION 2 💩💩💩💩
 
 
 A company needs to ground an agent in Copilot Studio answers using live enterprise data from a supported system via a Microsoft Power Platform connector.
@@ -679,7 +692,7 @@ Step 3: Select Sign in and create a new connection or reuse an existing connecti
 
 > Finalize: You save and bind the source to your agent.
 
-### QUESTION 3 💩💩
+### QUESTION 3 💩
 
 You deploy an agent in Microsoft Copilot Studio that triggers a cloud flow to update customer records in Microsoft Dataverse.
 
@@ -752,7 +765,7 @@ Targeted Fix: Since the root cause was a temporary authentication error that is 
 In Microsoft Copilot Studio, the Activity history (specifically within the integrated Power Automate cloud flow management or the Copilot's topic run history) allows you to see the real-time execution status of individual runs. This is the only option that lets you immediately validate if the most recent executions succeeded right after resolving the authentication error.
 
 
-### QUESTION 4 💩💩💩💩💩
+### QUESTION 4 💩💩💩💩
 
 A company is preparing an agent flow so that it can be invoked by an agent during conversations.
 
@@ -834,7 +847,7 @@ The workflow needs to be tested and verified directly within the flow authoring 
 <mark>Once verified, you publish the flow and add it to your agent as an active tool so the conversational orchestrator can dynamically call it during live interactions</mark>.
 
 
-### QUESTION 5 💩💩
+### QUESTION 5 💩
 
 A company uses an agent flow that occasionally requires human input before continuing execution.
 
@@ -972,7 +985,7 @@ To return structured results from an agent flow to your agent in Microsoft Copil
 In Microsoft Copilot Studio, when a topic or bot calls a Power Automate flow, data is sent into the flow via input parameters. To pass data, objects, or structured results back to the copilot during the exact same flow run, you must explicitly define one or more output parameters (such as a text, number, or boolean output) in the "Return value(s) to Power Virtual Agents/Copilot Studio" final step of the flow.
 
 
-### QUESTION 7 💩💩💩💩
+### QUESTION 7 💩💩💩
 
 You are configuring an agent in Copilot Studio for an organization. The organization uses Microsoft Dataverse, Dynamics 365, and SharePoint Online.
 
@@ -999,7 +1012,7 @@ Select and Place:
 
 **Solutions (Options)**
 
-* Create a manual response in the topic.
+* **Create a manual response in the topic**.
 * Connect to a Power Platform connector.
 * Upload a file to Agents Knowledge Base.
 * Configure a generative answer without enterprise data.
@@ -1011,7 +1024,7 @@ Select and Place:
 | **Retrieve the current balance** of a customer account stored in Dataverse. | [ 空白框 ] |
 | **Retrieve the real-time shipping** status of an order that updates throughout the day in Dynamics 365. | [ 空白框 ] |
 | Answer questions based on the **content of a static PDF policy document**. | [ 空白框 ] |
-| Provide a welcome message that does **NOT** depend on enterprise data. | [ 空白框 ] |
+| **Provide a welcome message** that does **NOT** depend on enterprise data. | [ 空白框 ] |
 
 
 -----
@@ -1040,13 +1053,13 @@ Select and Place:
 
 5. **Provide a welcome message that does NOT depend on enterprise data.**
 
-     * **选择：** `Create a manual response in the topic.`（在主题中创建手动回复）
+     * <span style="color:#FF6600">**选择：** `Create a manual response in the topic.`（在主题中创建手动回复）</span>
      * <mark>**原因：** 欢迎语是固定的文本，不需要连接任何企业系统去检索数据。直接在主题（通常是系统默认的问候主题）中添加一个“消息（Message）”节点并输入文本即可。</mark>
 
 **未使用的选项：** `Configure a generative answer without enterprise data.`（配置不含企业数据的生成式答案）在这个场景中不需要用到。生成式答案应当与知识库配合使用以提供有依据的回答，而纯粹的固定欢迎语用不上生成式节点。
 
 
-### QUESTION 8 💩💩💩💩
+### QUESTION 8 💩💩💩
 
 An agent calls a flow. The agent requires structured output values to be returned.
 
@@ -1091,7 +1104,7 @@ Explanation:
 
 Validating your parameter definitions is the correct first step. Unexpected or empty values typically occur because of a schema mismatch or because unsupported, nested data types are passed directly between the agent and the Power Automate flow.
 
-### QUESTION 9 💩💩💩💩
+### QUESTION 9 💩💩💩
 
 A company is building an agent in Copilot Studio.
 
@@ -1164,7 +1177,7 @@ C — Correct: Configuring knowledge sources in a generative answers node ground
 
 
 
-### QUESTION 10 💩💩💩
+### QUESTION 10 💩💩
 
 A company is building an agent in Copilot Studio topic that must retrieve real-time status information from an external REST API using a Send HTTP request node.
 
@@ -1235,7 +1248,7 @@ The standard HTTP GET method is specifically designed to fetch or retrieve data 
 When retrieving real-time data, the primary configuration requirement is telling Copilot Studio how to interpret the incoming data (JSON) and storing it in a custom variable so subsequent nodes in your topic can use it.
 
 
-### QUESTION 11 💩💩💩
+### QUESTION 11 💩💩
 
 A company is deploying an agent for employees.
 
@@ -1343,11 +1356,11 @@ Corect sequence confirmed
 
 - <mark>Publish → Retrieve: 必须先发布 Agent，才能获取集成所需的配置值</mark>
 - <mark>Retrieve → Configure Channel: 先获取 Agent 配置，再完成目标集成 Channel 的配置</mark>。
-- <mark>Implement → Validate → Deploy: 先完成 SDK 集成，在测试环境验证，最后部署生产环境</mark>。
+- <mark>**Implement → Validate → Deploy: 先完成 SDK 集成**，在测试环境验证，最后部署生产环境</mark>。
 
 考试记忆：
 
-<mark>Publish → Retrieve → Configure → Implement → Validate → Deploy</mark>
+<mark>**Publish → Retrieve → Configure → Implement → Validate → Deploy**</mark>
 
 这六个步骤符合题目给出的三个核心要求。
 
@@ -1380,7 +1393,7 @@ Once validation passes successfully, the final step is to push your custom appli
 
 
 
-### QUESTION 13 💩💩💩
+### QUESTION 13 💩💩
 
 An agent in Copilot Studio already exists in a development environment.
 
@@ -1388,7 +1401,7 @@ You need to prepare the agent so it can be moved to a production environment usi
 
 **You need to create an exportable package that contains the existing agent.**
 
-Which two actions should you perform? Each correct answer presents part of the solution.
+**Which two actions** should you perform? Each correct answer presents part of the solution.
 
 NOTE: Each correct selection is worth one point. 
 
@@ -1608,7 +1621,7 @@ How to Configure the Flow for Failure Handling To meet your requirements, you ne
 * Send a notification with relevant error details.
 
 
-### QUESTION 17 💩
+### QUESTION 17 
 
 An agent uses a flow that calls an external service which can occasionally fail or time out. 
 
@@ -1663,7 +1676,7 @@ How to Configure the Flow for Failure Handling To meet your requirements, you ne
 * **Send a notification with relevant error details**.
 
 
-### QUESTION 18 💩💩💩💩
+### QUESTION 18 💩💩💩
 
 A company uses an agent in Copilot Studio that produces structured responses using a reusable instruction template. 
 
@@ -1713,7 +1726,7 @@ Why not the others?
 
 **Exam tip: Model governance requires configuring the model itself; prompt templates control response behavior, not model selection.**
 
-### QUESTION 19  💩💩💩💩💩
+### QUESTION 19  💩💩💩💩
 
 A company needs to ground an agent in Copilot Studio answers using live enterprise data from a supported system via a Microsoft Power Platform connector. To meet the business needs, the builder must meet the following requirements:
 
@@ -2018,7 +2031,7 @@ Avoids Duplication: Adding it as an existing knowledge source directly reference
 Avoids Transactional Invocation: Creating a new custom connector inside the agent configuration utilizes Power Platform connectors. Power Platform connectors are designed for tool invocation (real-time API calls, writing data, and performing transactional operations), which violates your requirement to avoid a transactional tool setup.
 
 
-### QUESTION 24 💩💩💩💩
+### QUESTION 24 💩💩💩
 
 A solution containing an agent in Copilot Studio is deployed to multiple environments that require different configuration values.
 
@@ -2148,7 +2161,7 @@ Authentication: Credentials (like API keys, OAuth tokens, or Basic Auth) that ve
 The correct configuration setting to use is Input and mapping, because it directly links and passes the correct source data parameters into the data action
 
 
-### QUESTION 26 💩💩💩💩💩
+### QUESTION 26 💩💩💩💩
 
 A team uses environment variables to separate configuration from an agent so that the same solution can be moved between environments.
 
@@ -2193,7 +2206,7 @@ Multi environment behavior
 
 考试记忆： **Secret → Runtime resolution；View only → Read-only；Non-secret update → Republish.**
 
-### QUESTION 27 💩💩💩
+### QUESTION 27 💩💩
 
 A company has agents in Copilot Studio.
 
@@ -2240,7 +2253,7 @@ Real-Time Prevention: Data policies (Data Loss Prevention or DLP) function as a 
 Connector Isolation: Admins use the Power Platform admin center to categorize connectors into Business, Non-Business, or Blocked groups. This directly prevents insecure data flows by ensuring data cannot be leaked from business systems (like Microsoft Dataverse) to unapproved external channels or APIs. Reporting & Auditing: Violations of these data policies are logged and can be tracked centrally by administrators to report and monitor compliance across environments.
 
 
-### QUESTION 28 💩💩💩💩
+### QUESTION 28 💩💩💩
 
 A company is designing an agent flow that includes human in the loop stages during execution. The company requires that the agent flow perform the following actions:
 
@@ -2310,7 +2323,7 @@ Captures Data: The prompt explicitly states that the agent must "collect informa
 Pauses Execution: To collect this information from a human, the workflow must pause ("Wait for response") and hold the collected data ("capture inputs") to use in the subsequent steps.
 
 
-### QUESTION 29 💩💩💩💩
+### QUESTION 29 💩💩💩
 
 A company is building an agent topic in Copilot Studio. The agent topic uses a generative answers node to respond to user questions based on authorized knowledge sources.
 
@@ -2403,7 +2416,7 @@ The topic must meet the following requirements:
 
 ● Collect structured user input in a single step.
 
-● Store the submitted values for use later in the conversation.
+● <span style="color:#FF6600">Store the submitted values for use later in the conversation.</span>
 
 You need to configure the topic based on the requirements.
 
@@ -2421,6 +2434,7 @@ D. Add an Ask with Adaptive Card node to the topic.
 
 E. Use Action.Execute for the button so the card can run commands across channels.
 
+----------------------------------
 
 Correct answers: C and D.
 
@@ -2431,7 +2445,7 @@ The input fields collect structured user data, and `Action.Submit` submits the e
 
 - **D. Add an Ask with Adaptive Card node to the topic.**
 
-This node displays the Adaptive Card, collects the user's response, and makes the submitted values available for use later in the conversation.
+<span style="color:#FF6600">This node displays the Adaptive Card, collects the user's response, and makes the submitted values available for use later in the conversation.</span>
 
 Why not the others?
 
@@ -2661,7 +2675,7 @@ You can run a specific agent flow at a defined step in your topic by using an As
 
 Use a connector action to retrieve data during a conversation.
 
-### QUESTION 2 💩💩💩
+### QUESTION 2 💩💩
 
 **You need to determine how the agent in Copilot Studio should integrate with two different systems in the Blue Yonder environment, based on their characteristics and the tools available.**
 
@@ -2735,7 +2749,7 @@ Flight Status and Weather APIs (external): REST APIs with API keys HTTP request 
 - Generative AI knowledge：检索和利用文档、知识库等内容生成回答，不适合执行预订系统的事务操作。
 
 
-### QUESTION 3 💩💩💩
+### QUESTION 3 💩💩
 
 You need to determine an appropriate implementation related to the use of agent flows that is based on Blue Vender's design and compliance standards.
 
@@ -3109,7 +3123,7 @@ The best action to take is to restrict component collection to the primary agent
 
 Reference:
 
-### QUESTION 4 💩💩💩💩
+### QUESTION 4 💩💩💩
 
 
 You need to configure Operations Concierge so that **prompt-driven summarization behavior aligns with Fabrikam Inc.'s architectural requirements.**
@@ -3159,7 +3173,7 @@ Scenario: Specialized processing: Delegate summarization and classification requ
 [E] Custom Prompt Templates: Creating and applying a reusable template ensures consistent formatting, tone, and logic across all areas where your agent handles summarization and classification tasks.
 
 
-### QUESTION 5 💩💩💩
+### QUESTION 5 💩💩💩💩
 
 You need to connect Operations Concierge to Fabrikam Inc.'s **Azure AI Search knowledge index while complying with security requirements.**
 
@@ -3205,7 +3219,7 @@ Select and Place:
 
 
 
-### QUESTION 6 💩💩💩💩
+### QUESTION 6 💩💩💩
 
 You need to design a solution that provides Fabrikam Inc. with a multi-agent design approach with existing agents.
 
@@ -3291,7 +3305,7 @@ API Integration: It excels at leveraging connectors and Power Automate cloud flo
 Separation of Concerns: Delegating to a specialized tools-first agent keeps your orchestration layer lightweight and prevents a single agent from becoming too complex to maintain.
 
 
-### QUESTION 7 💩💩💩
+### QUESTION 7 💩💩
 
 You need to configure generative answers so the agent meets Fabrikam Inc’s business requirements. Which solutions should you use? To answer, move the appropriate solutions to the correct requirements. You may use each solution once, more than once, or not at all. You may need to move the split bar between panes or scroll to view content.
 
@@ -3359,7 +3373,7 @@ The alternative choices (such as uploading documents, configuring Azure AI Searc
 
 
 
-### QUESTION 8 💩💩💩💩💩
+### QUESTION 8 💩💩💩💩
 
 You need to ensure **that performance-related questions** are handled in accordance with Fabrikam Inc.’s defined architecture and business requirements.
 
@@ -3475,6 +3489,19 @@ Fabrikam Inc. has also defined a collaboration requirement with the existing Ser
 
 
 ### QUESTION 10 💩💩💩💩💩
+
+
+
+> Fabrikam Inc. will onboard two MCP servers as tools:
+
+> PartsOps MCP server: exposes tools for parts availability checks and parts request creation.
+>
+> The server requires per-user authentication because actions must be traceable to the requesting user.
+
+> WarrantyRules MCP server: exposes a read-only tool for validating warranty coverage.
+>
+> The server uses an API key shared by the agent team.
+
 
 You need to add Fabrikam Inc.’s MCP servers as a tool so the agent can perform the required operations during conversations.
 
