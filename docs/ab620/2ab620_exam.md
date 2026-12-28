@@ -3634,7 +3634,7 @@ Select and Place:
 -  <mark>Authenticated updates → Tools-first</mark>
 
 
-### QUESTION 2 💩💩💩💩
+### QUESTION 2 💩💩💩
 
 A company has an approved custom connector that uses a REST API for an internal system.
 
@@ -3726,7 +3726,7 @@ To surface the returned data of the connector to the user in Copilot Studio, the
 **Variable Storage: Copilot Studio cannot display raw JSON directly to users in a clean way**.
 
 
-### QUESTION 3 💩💩💩💩💩
+### QUESTION 3 💩💩💩💩
 
 A company has an Azure AI Search vector index that contains enterprise content and wants to use it as a knowledge source for an agent in Copilot Studio.
 
@@ -3864,13 +3864,15 @@ Select and Place:
 **1. Must allow calls from other agents（必须允许来自其他智能体的调用）**
 
 *   **正确选项：** `Publish the connected agent.`
-*  <mark>**解析：** 在 Copilot Studio 中，一个智能体必须处于**已发布（Published）** 状态，才能被其他智能体发现并调用。Microsoft Learn 文档指出，连接另一个 Copilot Studio 智能体的前提条件之一就是“另一个智能体必须已发布”。此外，主智能体只能在该智能体发布后，才能使用其最新版本。
+*  <mark>**解析：** 在 Copilot Studio 中，一个智能体必须处于**已发布（Published）** 状态，才能被其他智能体发现并调用。Microsoft Learn 文档指出，连接另一个 Copilot Studio 智能体的前提条件之一就是“另一个智能体必须已发布”。此外，主智能体只能在该智能体发布后，才能使用其最新版本。</mark>
 
-**2. Must allow agents to use the connected agent for collaboration.（必须允许智能体使用连接智能体进行协作。）**</mark>
+**2. Must allow agents to use the connected agent for collaboration.（必须允许智能体使用连接智能体进行协作。）**
+
 *   **正确选项：** `Add the connected agent.`
 *   **解析：** 要让主智能体（父智能体）与另一个独立的智能体进行协作，必须在主智能体的配置中**添加（Add）** 该连接智能体。官方步骤为：在主智能体的“智能体”页面选择“添加智能体”，并在“连接外部智能体”下选择 Copilot Studio，然后从列表中选择目标智能体。添加后，主智能体的编排运行时就能将请求路由到该连接智能体进行协作。
 
 **3. Must allow agents to invoke the connected agent in conversations.（必须允许智能体在对话中调用连接智能体。）**
+
 *   **正确选项：** `Add the connected agent.`
 *   **解析：** 与上一题逻辑一致。只有在主智能体中**添加**了连接智能体，主智能体的编排器（Orchestrator）才能在对话过程中识别用户请求与哪个专业智能体的领域匹配，并**调用（invoke）** 它来处理任务。添加步骤包括选择智能体并调整其描述，以确保 Copilot Studio 能理解何时应该调用它。
 
@@ -3886,7 +3888,7 @@ Explanation:
 
 **Box 1: Publish the connected agent.**
 
-To allow a primary Copilot Studio agent to delegate work to an existing secondary agent, the secondary agent must be published. For an agent to accept calls and be selectable by other agents, you must enable its capability to be used as a connected agent.
+**<mark>To allow a primary Copilot Studio agent to delegate work to an existing secondary agent, the secondary agent must be published.</mark>** For an agent to accept calls and be selectable by other agents, you must enable its capability to be used as a connected agent.
 
 **Box 2: Add the connected agent.**
 
@@ -3951,7 +3953,7 @@ Incorrect:
 [Not A] Adding the target agent as a Microsoft Fabric Data Agent is a separate, specialized pattern reserved strictly for reasoning over heavy data science pipelines and querying enterprise data lakes (like Lakehouses or Semantic Models). It is not used for standard cross-framework agent collaboration or general delegation within the native Copilot Studio interface.
 
 
-### QUESTION 6 💩💩💩💩💩
+### QUESTION 6 💩💩💩💩
 
 A company uses an agent in Copilot Studio that produces structured responses using a reusable instruction template. 
 
@@ -4290,7 +4292,7 @@ Select and Place:
 - **执行写入操作 → Connector tool**
 
 
-### QUESTION 12 💩💩💩
+### QUESTION 12 💩💩💩💩
 
 A company is extending agents in Copilot Studio with both external capabilities and enterprise content access. 
 
@@ -4671,7 +4673,7 @@ To configure a Copilot agent to send requests to the correct backend service in 
 When adding an MCP server using the onboarding wizard or custom connectors in Microsoft Copilot Studio, the Server URL is the primary endpoint used to establish the connection and discover the available tools. Once connected, Copilot can selectively govern which callable operations (like CreateTicket or EscalateIncident) are enabled for the agent directly through the Tools & Connections UI.
 
 
-### QUESTION 17 💩💩💩
+### QUESTION 17 💩💩
 
 An agent in Copilot Studio must complete tasks by automating **interactions with a legacy desktop application that does not use APIs**.
 
@@ -4742,7 +4744,7 @@ Incorrect:
 [Not A] Publishing the agent makes the bot available to end-users on live channels. While it applies settings to production, publishing is a deployment step rather than a diagnostic or setup step used to confirm execution context or inspect granular automation steps while a builder is actively testing.
 
 
-### QUESTION 18  💩💩
+### QUESTION 18  💩
 
 A company configures an agent flow that interacts with multiple systems to complete user requests. 
 
@@ -5444,13 +5446,17 @@ Explanation/Reference:
 Explanation:
 
 
-Incorrect:
+**<span style="color:red">Incorrect:</span>**
 
-* Add instructions in the custom prompt tool to restrict connector access during runtime.
+* <span style="color:red">Add instructions in the custom prompt tool to restrict connector access during runtime.</span>
 
-* Configure the custom prompt tool at the topic level so that other topics are not affected.
+* <span style="color:red">Create a custom prompt tool in the specific topic that instructs the model to respond using an executive-summary structure.</span>
 
-* Remove the generative answers node and rely only on the custom prompt to produce formatted responses.
+
+
+* <span style="color:red">Configure the custom prompt tool at the topic level so that other topics are not affected.</span>
+
+* <span style="color:red">Remove the generative answers node and rely only on the custom prompt to produce formatted responses.</span>
 
 
 ### QUESTION 28
@@ -5508,7 +5514,7 @@ Microsoft 文档明确说明，Custom Prompt 可以通过 Knowledge Object 接�
 因此选择 B. No。
 
 
-### QUESTION 29 💩💩
+### QUESTION 29 💩
 
 A company must enable an agent in Copilot Studio to execute operations exposed by an external MCP server.
 
@@ -5814,7 +5820,7 @@ Select and Place:
 
 
 
-### QUESTION 34 💩💩💩💩💩
+### QUESTION 34 💩💩💩💩
 
 A company is deploying an agent that uses generative responses. During pilot testing, some responses are blocked by responsible AI filtering. The company has Application Insights enabled.
 
