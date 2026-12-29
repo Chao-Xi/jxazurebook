@@ -6414,7 +6414,7 @@ Consistent Baselines: Every evaluation run generates a versioned, auditable scor
 
 
 
-### QUESTION 8 💩💩💩
+### QUESTION 8 💩💩
 
 A solution containing an agent in Copilot Studio is moved across environments. The agent relies on configuration values that are different between environments and are managed as environment variables.
 
@@ -6559,7 +6559,7 @@ In Power Platform and Copilot Studio Application Lifecycle Management (ALM), a m
 
 
 
-### QUESTION 10  💩💩💩💩
+### QUESTION 10  💩💩💩
 
 A team is standardizing ALM for agents in Copilot Studio.
 
@@ -6586,11 +6586,13 @@ D. Export the agent directly and then import it into another environment.
 
 B. Create a new custom solution from the Solutions area.
 
+> <mark>**C 错误：导出 Managed Solution 是部署阶段的操作，不是创建 ALM-ready Solution 的第一步**。</mark>
+
 解析
 
 - B 正确：**在 Power Platform 的 Solutions 区域创建 Custom Solution，再将 Copilot Studio Agent 添加到其中，作为 ALM 管理和跨环境部署的容器。**
 - <mark>A 错误：Channel 用于发布和访问 Agent，不是 ALM 容器。</mark>
-- <mark>C 错误：导出 Managed Solution 是部署阶段的操作，不是创建 ALM-ready Solution 的第一步。</mark>
+- <mark>**C 错误：导出 Managed Solution 是部署阶段的操作，不是创建 ALM-ready Solution 的第一步**。</mark>
 - D 错误：不应绕过 Solution 直接导出 Agent；Solution 支持依赖管理、版本控制和 Pipeline 部署。
 
 考试记忆：
